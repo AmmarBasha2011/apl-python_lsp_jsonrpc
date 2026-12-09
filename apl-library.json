@@ -1,20 +1,20 @@
 {
-  "name": "python_lsp_jsonrpc",
-  "package": "python-lsp-jsonrpc",
-  "version": "1.0.0",
-  "title": "مكتبة python_lsp_jsonrpc — مكتبة pylsp_jsonrpc للغة APL للغة APL",
-  "description": "مكتبة pylsp_jsonrpc للغة APL. كلمات عربية للغة APL تلف حزمة pylsp_jsonrpc.",
-  "entry": "python_lsp_jsonrpc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-lsp-jsonrpc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_lsp_jsonrpc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_lsp_jsonrpc"
+ "name": "python_lsp_jsonrpc",
+ "package": "python-lsp-jsonrpc",
+ "version": "1.0.0",
+ "title": "مكتبة python_lsp_jsonrpc للغة APL",
+ "description": "مكتبة pylsp_jsonrpc للغة APL. كلمات عربية للغة APL تلف حزمة pylsp_jsonrpc.",
+ "entry": "python_lsp_jsonrpc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-lsp-jsonrpc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_lsp_jsonrpc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_lsp_jsonrpc"
 }
