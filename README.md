@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة python_lsp_jsonrpc للغة APL
 
 مكتبة pylsp_jsonrpc للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pylsp_jsonrpc`.
